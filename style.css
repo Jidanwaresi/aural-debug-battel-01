@@ -8,7 +8,7 @@
   --silver: #c9ccce;
   --panel: #e8e9e6;
   --accent: #aeb3b5;
-  --body: #E5E0D7;
+  --body: #e5e0d7;
 }
 * {
   box-sizing: border-box;
@@ -116,7 +116,7 @@ h1 em,
 h2 em {
   font-family: Georgia, serif;
   font-weight: 400;
-  color: #C5B39C;
+  color: #c5b39c;
 }
 .intro {
   max-width: 410px;
@@ -168,7 +168,7 @@ h2 em {
   justify-content: center;
   height: 500px;
   width: 500px;
-  background: #CCC0AE;
+  background: #ccc0ae;
   border-radius: 50%;
 }
 .image-orbit {
@@ -177,7 +177,6 @@ h2 em {
   border-radius: 50%;
   background: #d7d9d7;
   position: absolute;
-
 }
 .headphones {
   width: 420px;
@@ -231,7 +230,7 @@ h2 em {
   font-size: clamp(42px, 4.5vw, 60px);
   line-height: 1.02;
   letter-spacing: -2.5px;
-  font-weight: 500;
+  font-weight: 700;
   margin: 22px 0;
 }
 .feature-grid {
@@ -269,15 +268,17 @@ h2 em {
   color: #f4f4f1;
 }
 .feature-dark span,
-.feature-dark p {
-  color: #b9bec0;
+.feature-dark p,
+.feature-accent span,
+.feature-accent p {
+  color: var(--paper);
 }
 .feature-light {
-  background: #e4e6e4;
+  background: #ded7cb;
 }
 .feature-accent {
-  background: #d2d5d5;
-  color: #202326;
+  background: #a78e70;
+  color: var(--paper);
 }
 .details {
   background: #e9eae7;
