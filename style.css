@@ -8,9 +8,12 @@
   --silver: #c9ccce;
   --panel: #e8e9e6;
   --accent: #aeb3b5;
+  --body: #e5e0d7;
 }
 * {
-  box-sizing: content-box;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
 }
 html {
   scroll-behavior: smooth;
@@ -27,8 +30,10 @@ a {
 .site-header {
   height: 76px;
   padding: 0 7.2%;
-  display: block;
-  background: var(--paper);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--paper);
   border-bottom: 1px solid var(--line);
   position: relative;
   z-index: 5;
@@ -45,9 +50,9 @@ a {
 .main-nav {
   display: flex;
   gap: 38px;
-  position: absolute;
+  /* position: absolute;
   left: 36%;
-  top: 31px;
+  top: 31px; */
 }
 .main-nav a {
   text-decoration: none;
@@ -60,7 +65,7 @@ a {
   display: flex;
   align-items: center;
   gap: 26px;
-  margin-top: 21px;
+  /* margin-top: 21px; */
   font-size: 12px;
 }
 .cart-link {
@@ -76,10 +81,17 @@ a {
   letter-spacing: 0.5px;
 }
 #menu-toggle {
-  display: block;
+  display: none;
 }
 .menu-button {
   display: none;
+}
+.menu-button span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: black;
+  margin: 5px;
 }
 .hero {
   display: grid;
@@ -87,7 +99,7 @@ a {
   min-height: 650px;
   padding: 65px 7.2% 48px;
   gap: 5%;
-  background: var(--paper);
+  background: var(--body);
   overflow: hidden;
 }
 .hero-copy {
@@ -97,21 +109,21 @@ a {
   font-size: 10px;
   letter-spacing: 2.1px;
   font-weight: 600;
-  color: #72777a;
+  color: var(--ink);
   text-transform: uppercase;
 }
 h1 {
   font-size: clamp(52px, 5.4vw, 78px);
   line-height: 0.99;
   letter-spacing: -4px;
-  font-weight: 500;
+  font-weight: 700;
   margin: 28px 0 24px;
 }
 h1 em,
 h2 em {
   font-family: Georgia, serif;
   font-weight: 400;
-  color: #858b8e;
+  color: #c5b39c;
 }
 .intro {
   max-width: 410px;
@@ -161,8 +173,10 @@ h2 em {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 500px;
-  background: #e9eae7;
+  height: 500px;
+  width: 500px;
+  background: #ccc0ae;
+  border-radius: 50%;
 }
 .image-orbit {
   width: 420px;
@@ -172,19 +186,21 @@ h2 em {
   position: absolute;
 }
 .headphones {
-  width: 108%;
-  height: 440px;
+  width: 420px;
+  height: 420px;
   object-fit: cover;
   position: relative;
   mix-blend-mode: multiply;
+  border-radius: 50%;
 }
 .floating-note {
   position: absolute;
   right: 18px;
   bottom: 30px;
   background: #f7f7f4;
-  padding: 16px 20px;
+  padding: 12px 25px;
   border: 1px solid var(--line);
+  border-radius: 10px;
 }
 .floating-note span,
 .floating-note small {
@@ -222,7 +238,7 @@ h2 em {
   font-size: clamp(42px, 4.5vw, 60px);
   line-height: 1.02;
   letter-spacing: -2.5px;
-  font-weight: 500;
+  font-weight: 700;
   margin: 22px 0;
 }
 .feature-grid {
@@ -260,15 +276,17 @@ h2 em {
   color: #f4f4f1;
 }
 .feature-dark span,
-.feature-dark p {
-  color: #b9bec0;
+.feature-dark p,
+.feature-accent span,
+.feature-accent p {
+  color: var(--paper);
 }
 .feature-light {
-  background: #e4e6e4;
+  background: #ded7cb;
 }
 .feature-accent {
-  background: #d2d5d5;
-  color: #202326;
+  background: #a78e70;
+  color: var(--paper);
 }
 .details {
   background: #e9eae7;
@@ -338,14 +356,32 @@ footer {
     height: 68px;
   }
   .main-nav {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    background-color: var(--paper);
+    width: 100vw;
+    height: 20vh;
+    margin: 0;
+    padding: 20px;
+    gap: 20px;
+    position: absolute;
+    top: 68px;
+    left: 0px;
+  }
+
+  #menu-toggle:checked ~ .main-nav {
     display: flex;
   }
+
   .header-actions {
-    gap: 10px;
-    margin-top: 20px;
+    display: none;
   }
   .header-cta {
     display: none;
+  }
+  .menu-button {
+    display: block;
   }
   .hero {
     display: block;
@@ -355,20 +391,30 @@ footer {
     padding-top: 15px;
   }
   h1 {
-    font-size: 56px;
-    letter-spacing: -2.8px;
+    font-size: 45px;
+    letter-spacing: 1px;
+  }
+  .intro {
+    width: 70%;
+  }
+  .hero-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
   }
   .hero-visual {
-    height: 320px;
+    height: 90vw;
+    width: 90vw;
     margin-top: 30px;
   }
   .image-orbit {
-    width: 260px;
-    height: 260px;
+    width: 80vw;
+    height: 80vw;
   }
   .headphones {
-    width: 100%;
-    height: 280px;
+    width: 80vw;
+    height: 80vw;
   }
   .hero-meta {
     margin-top: 45px;
