@@ -8,6 +8,7 @@
   --silver: #c9ccce;
   --panel: #e8e9e6;
   --accent: #aeb3b5;
+  --body: #E5E0D7;
 }
 * {
   box-sizing: border-box;
@@ -91,7 +92,7 @@ a {
   min-height: 650px;
   padding: 65px 7.2% 48px;
   gap: 5%;
-  background: var(--paper);
+  background: var(--body);
   overflow: hidden;
 }
 .hero-copy {
@@ -101,21 +102,21 @@ a {
   font-size: 10px;
   letter-spacing: 2.1px;
   font-weight: 600;
-  color: #72777a;
+  color: var(--ink);
   text-transform: uppercase;
 }
 h1 {
   font-size: clamp(52px, 5.4vw, 78px);
   line-height: 0.99;
   letter-spacing: -4px;
-  font-weight: 500;
+  font-weight: 700;
   margin: 28px 0 24px;
 }
 h1 em,
 h2 em {
   font-family: Georgia, serif;
   font-weight: 400;
-  color: #858b8e;
+  color: #C5B39C;
 }
 .intro {
   max-width: 410px;
@@ -165,8 +166,10 @@ h2 em {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 500px;
-  background: #e9eae7;
+  height: 500px;
+  width: 500px;
+  background: #CCC0AE;
+  border-radius: 50%;
 }
 .image-orbit {
   width: 420px;
@@ -174,20 +177,22 @@ h2 em {
   border-radius: 50%;
   background: #d7d9d7;
   position: absolute;
+
 }
 .headphones {
-  width: 108%;
-  height: 440px;
+  width: 420px;
+  height: 420px;
   object-fit: cover;
   position: relative;
   mix-blend-mode: multiply;
+  border-radius: 50%;
 }
 .floating-note {
   position: absolute;
   right: 18px;
   bottom: 30px;
   background: #f7f7f4;
-  padding: 16px 20px;
+  padding: 12px 25px;
   border: 1px solid var(--line);
 }
 .floating-note span,
