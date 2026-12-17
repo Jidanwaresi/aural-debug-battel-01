@@ -10,7 +10,9 @@
   --accent: #aeb3b5;
 }
 * {
-  box-sizing: content-box;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
 }
 html {
   scroll-behavior: smooth;
@@ -27,8 +29,10 @@ a {
 .site-header {
   height: 76px;
   padding: 0 7.2%;
-  display: block;
-  background: var(--paper);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--paper);
   border-bottom: 1px solid var(--line);
   position: relative;
   z-index: 5;
@@ -45,9 +49,9 @@ a {
 .main-nav {
   display: flex;
   gap: 38px;
-  position: absolute;
+  /* position: absolute;
   left: 36%;
-  top: 31px;
+  top: 31px; */
 }
 .main-nav a {
   text-decoration: none;
@@ -60,7 +64,7 @@ a {
   display: flex;
   align-items: center;
   gap: 26px;
-  margin-top: 21px;
+  /* margin-top: 21px; */
   font-size: 12px;
 }
 .cart-link {
@@ -76,7 +80,7 @@ a {
   letter-spacing: 0.5px;
 }
 #menu-toggle {
-  display: block;
+  display: none;
 }
 .menu-button {
   display: none;
