@@ -219,7 +219,10 @@ h1 em{
 .features {
   padding: 105px 7.2% 115px;
 }
-.section-heading h2,
+.section-heading h2{
+  font-weight: 600;
+  font-size: 40px;
+}
 .details h2,
 .buy-section h2 {
   font-size: clamp(42px, 4.5vw, 60px);
@@ -228,50 +231,56 @@ h1 em{
   font-weight: 500;
   margin: 22px 0;
 }
+.section-heading p{
+  color: #6D6A64;
+}
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 14px;
-  margin-top: 55px;
+  /* margin-top: 40px; */
 }
 .feature-card {
-  min-height: 245px;
-  padding: 28px;
+  min-height: 25px;
+  padding-left: 30px;
+  /* padding-bottom: 30px; */
   background: #e8e9e6;
   border: 1px solid #dfe0dc;
+  border-radius: 5px;
+  
 }
-.feature-card span {
+/* .feature-card span {
   font-size: 9px;
   letter-spacing: 1.4px;
-  color: #777;
-}
+  color: #777;  } */
 .feature-card h3 {
-  font-size: 25px;
+  font-size: 24px;
   line-height: 1.12;
-  font-weight: 500;
-  letter-spacing: -0.8px;
-  margin-top: 62px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  /* margin-top: 62px; */
 }
-.feature-card p {
+/* .feature-card p {
   font-size: 12px;
   line-height: 1.7;
   color: #6d7275;
   max-width: 240px;
-}
+} */
 .feature-dark {
   background: #25292c;
   color: #f4f4f1;
+  
 }
-.feature-dark span,
+/* .feature-dark span,
 .feature-dark p {
-  color: #b9bec0;
-}
+  color: #b9bec0; 
+}*/
 .feature-light {
-  background: #e4e6e4;
+  background: #DED7CB;
 }
 .feature-accent {
-  background: #d2d5d5;
-  color: #202326;
+  background: #A78E70;
+  color: white;
 }
 .details {
   background: #e9eae7;
