@@ -181,11 +181,12 @@ h1 em{
 }
 .floating-note {
   position: absolute;
-  right: 18px;
-  bottom: 30px;
+  right: 80px;
+  bottom: 130px;
   background: #f7f7f4;
-  padding: 16px 20px;
+  padding: 12px 20px;
   border: 1px solid var(--line);
+  border-radius: 5px;
 }
 .floating-note span,
 .floating-note small {
