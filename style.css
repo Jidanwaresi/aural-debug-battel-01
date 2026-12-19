@@ -203,7 +203,8 @@ h1 em{
 }
 .ticker {
   display: flex;
-  justify-content: space-around;
+  /* justify-content: space-around; */
+  gap: 25px;
   align-items: center;
   padding: 22px 7%;
   background: #202326;
