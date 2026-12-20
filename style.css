@@ -28,7 +28,9 @@ a {
 .site-header {
   height: 76px;
   padding: 0 7.2%;
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   background: var(--paper);
   border-bottom: 1px solid var(--line);
   position: relative;
