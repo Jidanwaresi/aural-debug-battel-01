@@ -17,6 +17,8 @@ html {
 }
 body {
   margin: 0;
+  padding: 0;
+  box-sizing: border-box;
   background: var(--paper);
   color: var(--ink);
   font-family: Inter, Arial, sans-serif;
@@ -27,12 +29,14 @@ a {
 .site-header {
   height: 76px;
   padding: 0 7.2%;
-  display: block;
+  display: flex;
+  justify-content: space-between;
   background: var(--paper);
   border-bottom: 1px solid var(--line);
   position: relative;
   z-index: 5;
 }
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -44,6 +48,7 @@ a {
 }
 .main-nav {
   display: flex;
+  flex-direction: row;
   gap: 38px;
   position: absolute;
   left: 36%;
@@ -60,9 +65,10 @@ a {
   display: flex;
   align-items: center;
   gap: 26px;
-  margin-top: 21px;
+  /* margin-top: 21px; */
   font-size: 12px;
 }
+
 .cart-link {
   text-decoration: none;
   color: #444;
@@ -76,7 +82,7 @@ a {
   letter-spacing: 0.5px;
 }
 #menu-toggle {
-  display: block;
+  display: none;
 }
 .menu-button {
   display: none;
@@ -85,9 +91,9 @@ a {
   display: grid;
   grid-template-columns: 1fr 1fr;
   min-height: 650px;
-  padding: 65px 7.2% 48px;
+  padding: 0px 7.2% 0px;
   gap: 5%;
-  background: var(--paper);
+  background: #E5E0D7;
   overflow: hidden;
 }
 .hero-copy {
@@ -97,21 +103,21 @@ a {
   font-size: 10px;
   letter-spacing: 2.1px;
   font-weight: 600;
-  color: #72777a;
+  color: #1E1E1D;
   text-transform: uppercase;
 }
 h1 {
   font-size: clamp(52px, 5.4vw, 78px);
   line-height: 0.99;
   letter-spacing: -4px;
-  font-weight: 500;
+  font-weight: 700;
   margin: 28px 0 24px;
 }
-h1 em,
-h2 em {
-  font-family: Georgia, serif;
+h1 em{
+  /* font-family: Georgia, serif; */
+  font-style: normal;
   font-weight: 400;
-  color: #858b8e;
+  color: #B09777;
 }
 .intro {
   max-width: 410px;
@@ -162,29 +168,31 @@ h2 em {
   align-items: center;
   justify-content: center;
   min-height: 500px;
-  background: #e9eae7;
+  /* background: #e9eae7; */
 }
 .image-orbit {
   width: 420px;
   height: 420px;
   border-radius: 50%;
-  background: #d7d9d7;
+  background:#CCC0AE;
   position: absolute;
 }
 .headphones {
-  width: 108%;
-  height: 440px;
+  border-radius: 50%;
+  width: 420px;
+  height: 420px;
   object-fit: cover;
   position: relative;
   mix-blend-mode: multiply;
 }
 .floating-note {
   position: absolute;
-  right: 18px;
-  bottom: 30px;
+  right: 80px;
+  bottom: 130px;
   background: #f7f7f4;
-  padding: 16px 20px;
+  padding: 12px 20px;
   border: 1px solid var(--line);
+  border-radius: 5px;
 }
 .floating-note span,
 .floating-note small {
@@ -201,7 +209,8 @@ h2 em {
 }
 .ticker {
   display: flex;
-  justify-content: space-around;
+  /* justify-content: space-around; */
+  gap: 25px;
   align-items: center;
   padding: 22px 7%;
   background: #202326;
@@ -214,9 +223,14 @@ h2 em {
   font-size: 13px;
 }
 .features {
-  padding: 105px 7.2% 115px;
+  padding: 45px 7.2% 115px;
 }
-.section-heading h2,
+.section-heading h2{
+  
+  margin: 15px;
+  font-weight: 600;
+  font-size: 40px;
+}
 .details h2,
 .buy-section h2 {
   font-size: clamp(42px, 4.5vw, 60px);
@@ -225,29 +239,34 @@ h2 em {
   font-weight: 500;
   margin: 22px 0;
 }
+.section-heading p{
+  color: #6D6A64;
+}
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 14px;
-  margin-top: 55px;
+  /* margin-top: 40px; */
 }
 .feature-card {
-  min-height: 245px;
-  padding: 28px;
+  min-height: 25px;
+  padding-left: 30px;
+  /* padding-bottom: 30px; */
   background: #e8e9e6;
   border: 1px solid #dfe0dc;
+  border-radius: 5px;
+  
 }
 .feature-card span {
   font-size: 9px;
   letter-spacing: 1.4px;
-  color: #777;
-}
+  color: #777;  }
 .feature-card h3 {
-  font-size: 25px;
+  font-size: 24px;
   line-height: 1.12;
-  font-weight: 500;
-  letter-spacing: -0.8px;
-  margin-top: 62px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  /* margin-top: 62px; */
 }
 .feature-card p {
   font-size: 12px;
@@ -258,17 +277,18 @@ h2 em {
 .feature-dark {
   background: #25292c;
   color: #f4f4f1;
+  
 }
 .feature-dark span,
 .feature-dark p {
-  color: #b9bec0;
+  color: #b9bec0; 
 }
 .feature-light {
-  background: #e4e6e4;
+  background: #DED7CB;
 }
 .feature-accent {
-  background: #d2d5d5;
-  color: #202326;
+  background: #A78E70;
+  color: white;
 }
 .details {
   background: #e9eae7;
@@ -331,44 +351,92 @@ footer {
     margin: 0;
   }
   .site-header {
-    padding: 0 20px;
-    height: 68px;
+    /* padding: 0 20px;
+    height: 68px; */
+    position: relative;
+    padding-top: 16px;
+    height: auto;
+   min-height: 76px;
+   padding: 0 6%;
+   flex-wrap: wrap;
+   align-items: center;
+   
   }
   .brand {
     height: 68px;
   }
   .main-nav {
     display: flex;
+    position: static;
+    flex-direction: column;
+    width: 100%;
+    gap: 18px;
+    padding: 20px 0 12px;
+    font-weight: 800;
   }
+  
+  
   .header-actions {
-    gap: 10px;
-    margin-top: 20px;
+    display: none;
+   
   }
   .header-cta {
     display: none;
   }
+  .site-header .menu-button{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   
+    top: 14px;
+    right: 20px;
+    left: auto;
+    margin: 0;
+    cursor: pointer;
+    position: absolute;
+  }
+  
   .hero {
-    display: block;
-    padding: 35px 20px 28px;
+    display: flex;
+    flex-direction: column;
+    padding: 0px 20px 28px;
   }
   .hero-copy {
     padding-top: 15px;
+    margin: 0;
   }
   h1 {
     font-size: 56px;
     letter-spacing: -2.8px;
   }
+  .hero-actions{
+    display: block;
+  }
+  .price small{
+    display: none;
+  }
   .hero-visual {
-    height: 320px;
-    margin-top: 30px;
+    height: 120px;
+    margin-top: 0px;
   }
   .image-orbit {
+    margin: 0;
     width: 260px;
     height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
   }
   .headphones {
-    width: 100%;
-    height: 280px;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+  }
+  .floating-note{
+    display: none;
+  }
+  .span3{
+    display: none;
   }
   .hero-meta {
     margin-top: 45px;
@@ -379,6 +447,7 @@ footer {
     overflow: hidden;
     white-space: nowrap;
   }
+
   .features {
     padding: 70px 20px;
   }
