@@ -12,19 +12,29 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#"><span>AURAL</span></a>
+      <a class="brand" href="#">
+        <span>AURAL</span>
+      </a>
+
       <input type="checkbox" id="menu-toggle" />
+
+      <label class="menu-button" for="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
       <nav class="main-nav">
-        <a href="#sound">Sound</a><a href="#design">Design</a
-        ><a href="#details">Details</a><a href="#reviews">Reviews</a>
+        <a href="#sound">Sound</a>
+        <a href="#design">Design</a>
+        <a href="#details">Details</a>
+        <a href="#reviews">Reviews</a>
       </nav>
+
       <div class="header-actions">
-        <a href="#cart" class="cart-link">Bag <span>0</span></a
-        ><a href="#buy" class="header-cta">Shop now</a>
+        <a href="#cart" class="cart-link">Bag <span>0</span></a>
+        <a href="#buy" class="header-cta">Shop now</a>
       </div>
-      <label class="menu-button" for="menu-toggle"
-        ><span></span><span></span
-      ></label>
     </header>
     <main>
       <section class="hero" id="sound">
@@ -41,9 +51,6 @@
             >
             <p class="price">₹24,990 <small>Inclusive of all taxes</small></p>
           </div>
-          <div class="hero-meta">
-            <span>01 / 03</span><span>PURE SOUND, NO DISTRACTIONS</span>
-          </div>
         </div>
         <div class="hero-visual">
           <div class="image-orbit"></div>
@@ -52,35 +59,29 @@
             src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1400&q=88"
             alt="AURAL One wireless headphones"
           />
-          <div class="floating-note">
-            <span>40 mm</span><small>Custom drivers</small>
-          </div>
+        </div>
+        <div class="floating-note">
+          <span>40 mm</span><small>Custom drivers</small>
         </div>
       </section>
       <section class="ticker">
-        <span>PURE SOUND</span><b>✳</b><span>ALL-DAY COMFORT</span><b>✳</b
-        ><span>NOISE CONTROL</span><b>✳</b><span>PURE SOUND</span>
+        <span>PURE SOUND</span><b>✳</b><span>ALL-DAY COMFORT</span
+        ><b class="hide">✳</b><span class="mobile-hide">NOISE CONTROL</span>
       </section>
       <section class="features" id="design">
         <div class="section-heading">
           <p class="eyebrow">ENGINEERED TO DISAPPEAR</p>
-          <h2>Less noise.<br /><em>More you.</em></h2>
+          <h2>Less noise More you.</h2>
         </div>
         <div class="feature-grid">
           <article class="feature-card feature-dark">
-            <span>01 / SOUND</span>
             <h3>Every detail,<br />beautifully clear.</h3>
-            <p>Rich, balanced audio tuned for the way you listen.</p>
           </article>
           <article class="feature-card feature-light">
-            <span>02 / COMFORT</span>
             <h3>Made for<br />the long listen.</h3>
-            <p>Soft memory foam and a lightweight, considered fit.</p>
           </article>
           <article class="feature-card feature-accent">
-            <span>03 / FOCUS</span>
             <h3>Your world.<br />On your terms.</h3>
-            <p>Adaptive noise control when you need your space.</p>
           </article>
         </div>
       </section>
