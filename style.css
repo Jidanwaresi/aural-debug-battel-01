@@ -47,6 +47,7 @@ a {
 }
 .main-nav {
   display: flex;
+
   gap: 38px;
   position: static;
 }
@@ -57,11 +58,9 @@ a {
   letter-spacing: 0.3px;
 }
 .header-actions {
-  float: right;
   display: flex;
   align-items: center;
   gap: 26px;
-  margin-top: 21px;
   font-size: 12px;
 }
 .cart-link {
