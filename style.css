@@ -74,6 +74,7 @@ a {
   padding: 12px 21px;
   font-size: 11px;
   letter-spacing: 0.5px;
+  border-radius: 4px;
 }
 #menu-toggle {
   position: absolute;
@@ -133,13 +134,17 @@ a {
   overflow: hidden;
 }
 .hero-copy {
-  padding-top: 76px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px 0;
 }
 .eyebrow {
   font-size: 10px;
   letter-spacing: 2.1px;
   font-weight: 600;
-  color: #72777a;
+  color: black;
+  font-weight: bold;
   text-transform: uppercase;
 }
 h1 {
@@ -174,9 +179,12 @@ h2 em {
   padding: 16px 20px;
   background: var(--ink);
   color: #fff;
+  font-weight: 700;
   text-decoration: none;
   font-size: 11px;
-  letter-spacing: 0.3px;
+  letter-spacing: 0.9px;
+  word-spacing: 0.9px;
+  border-radius: 4px;
 }
 .price {
   font-size: 16px;
@@ -243,13 +251,14 @@ h2 em {
 }
 .ticker {
   display: flex;
-  justify-content: space-around;
   align-items: center;
+  gap: 2%;
   padding: 22px 7%;
   background: #202326;
   color: #f4f4f1;
   letter-spacing: 2px;
   font-size: 9px;
+  font-weight: bold;
 }
 .ticker b {
   color: #aeb3b5;
@@ -415,6 +424,18 @@ footer {
     font-size: 56px;
     letter-spacing: -2.8px;
   }
+  .hero-actions{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+      small{
+        display: none;
+      }
+  }
+
+
   .hero-visual {
     height: 320px;
     margin-top: 30px;
