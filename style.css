@@ -380,6 +380,21 @@ footer {
     height: 68px;
   }
   .main-nav {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    width: 100%;
+    padding: 25px 20px;
+    flex-direction: column;
+    gap: 22px;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+  }
+  #menu-toggle:checked ~ .main-nav {
+    display: flex;
+  }
+  .menu-button {
     display: flex;
   }
   .header-actions {
