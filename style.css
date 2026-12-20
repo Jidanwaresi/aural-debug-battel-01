@@ -48,9 +48,9 @@ a {
 .main-nav {
   display: flex;
   gap: 38px;
-  position: absolute;
-  left: 36%;
-  top: 31px;
+  position: static;
+  /* left: 36%;
+  top: 31px; */
 }
 .main-nav a {
   text-decoration: none;
