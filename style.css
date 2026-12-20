@@ -17,6 +17,8 @@ html {
 }
 body {
   margin: 0;
+  padding: 0;
+  box-sizing: border-box;
   background: var(--paper);
   color: var(--ink);
   font-family: Inter, Arial, sans-serif;
@@ -89,7 +91,7 @@ a {
   display: grid;
   grid-template-columns: 1fr 1fr;
   min-height: 650px;
-  padding: 65px 7.2% 48px;
+  padding: 0px 7.2% 0px;
   gap: 5%;
   background: #E5E0D7;
   overflow: hidden;
@@ -113,6 +115,7 @@ h1 {
 }
 h1 em{
   /* font-family: Georgia, serif; */
+  font-style: normal;
   font-weight: 400;
   color: #B09777;
 }
@@ -220,9 +223,11 @@ h1 em{
   font-size: 13px;
 }
 .features {
-  padding: 105px 7.2% 115px;
+  padding: 45px 7.2% 115px;
 }
 .section-heading h2{
+  
+  margin: 15px;
   font-weight: 600;
   font-size: 40px;
 }
@@ -252,10 +257,10 @@ h1 em{
   border-radius: 5px;
   
 }
-/* .feature-card span {
+.feature-card span {
   font-size: 9px;
   letter-spacing: 1.4px;
-  color: #777;  } */
+  color: #777;  }
 .feature-card h3 {
   font-size: 24px;
   line-height: 1.12;
@@ -263,21 +268,21 @@ h1 em{
   font-weight: 600;
   /* margin-top: 62px; */
 }
-/* .feature-card p {
+.feature-card p {
   font-size: 12px;
   line-height: 1.7;
   color: #6d7275;
   max-width: 240px;
-} */
+}
 .feature-dark {
   background: #25292c;
   color: #f4f4f1;
   
 }
-/* .feature-dark span,
+.feature-dark span,
 .feature-dark p {
   color: #b9bec0; 
-}*/
+}
 .feature-light {
   background: #DED7CB;
 }
@@ -348,11 +353,14 @@ footer {
   .site-header {
     /* padding: 0 20px;
     height: 68px; */
-     height: auto;
+    position: relative;
+    padding-top: 16px;
+    height: auto;
    min-height: 76px;
    padding: 0 6%;
    flex-wrap: wrap;
    align-items: center;
+   
   }
   .brand {
     height: 68px;
@@ -370,30 +378,47 @@ footer {
   
   .header-actions {
     display: none;
-    /* gap: 10px;
-    margin-top: 20px; */
+   
   }
   .header-cta {
     display: none;
   }
+  .site-header .menu-button{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   
+    top: 14px;
+    right: 20px;
+    left: auto;
+    margin: 0;
+    cursor: pointer;
+    position: absolute;
+  }
+  
   .hero {
     display: flex;
     flex-direction: column;
-    margin: 0;
-    /* padding: 35px 20px 28px; */
+    padding: 0px 20px 28px;
   }
   .hero-copy {
-    /* padding-top: 15px; */
+    padding-top: 15px;
     margin: 0;
   }
   h1 {
     font-size: 56px;
     letter-spacing: -2.8px;
   }
+  .hero-actions{
+    display: block;
+  }
+  .price small{
+    display: none;
+  }
   .hero-visual {
-    height: 320px;
-    margin: 0;
-    /* margin-top: 30px; */
+    height: 120px;
+    margin-top: 0px;
   }
   .image-orbit {
     margin: 0;
@@ -410,7 +435,9 @@ footer {
   .floating-note{
     display: none;
   }
-  
+  .span3{
+    display: none;
+  }
   .hero-meta {
     margin-top: 45px;
   }
