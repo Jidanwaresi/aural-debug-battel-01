@@ -10,7 +10,7 @@
   --accent: #aeb3b5;
 }
 * {
-  box-sizing: content-box;
+  box-sizing: border-box;
 }
 html {
   scroll-behavior: smooth;
