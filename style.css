@@ -83,6 +83,46 @@ a {
 .menu-button {
   display: none;
 }
+
+@media (max-width: 760px) {
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    width: 100%;
+    padding: 25px 20px;
+    flex-direction: column;
+    gap: 22px;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .header-actions {
+  display: none;
+  }
+
+  #menu-toggle:checked ~ .main-nav {
+    display: flex;
+  }
+
+  .menu-button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    cursor: pointer;
+    z-index: 10;
+  }
+
+  .menu-button span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: var(--ink);
+  }
+}
+
 .hero {
   display: grid;
   grid-template-columns: 1fr 1fr;
