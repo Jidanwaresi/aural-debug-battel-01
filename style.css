@@ -76,7 +76,9 @@ a {
   letter-spacing: 0.5px;
 }
 #menu-toggle {
-  display: block;
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
 }
 .menu-button {
   display: none;
